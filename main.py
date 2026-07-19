@@ -26,6 +26,9 @@ app.add_middleware(
 
 class IdeaRequest(BaseModel):
     idea: str
+@app.get("/health")
+async def health():
+    return {"status": "ok"}
 
 @app.post("/analyze")
 async def analyze_idea(request: IdeaRequest):
