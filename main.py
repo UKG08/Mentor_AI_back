@@ -17,8 +17,8 @@ app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "http://localhost:3000",              # local dev
-        "https://YOUR-FRONTEND.vercel.app",    # replace with your real Vercel URL after deploy
+        "https://mentor-ai-fron.vercel.app",
+        "http://localhost:3000",    # replace with your real Vercel URL after deploy
     ],
     allow_methods=["*"],
     allow_headers=["*"],
